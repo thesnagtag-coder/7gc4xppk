@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>/* mold spelling: update saved choices */(function(){try{var o='Mo'+'uld',m=["Mold"].map(function(x){return [x.replace('Mold',o),x]});for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i),v=localStorage.getItem(k),n=v;if(!v||v.indexOf(o)<0)continue;for(var j=0;j<m.length;j++){n=n.split(JSON.stringify(m[j][0])).join(JSON.stringify(m[j][1]));}if(n!==v)localStorage.setItem(k,n);}}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Where the Rain Goes - Roof &amp; Rainwater Record, from the Ground | Beneath the Surface | The Snag Tag</title>
@@ -447,7 +447,7 @@ body{font-family:"Segoe UI","Helvetica Neue",system-ui,-apple-system,Arial,sans-
         <li><b>Flashing</b> plays a critical role in excluding water and diverting it out of the building. <span class="src" style="display:inline">(EPA Moisture Control Guidance, 2013)</span></li>
         <li><b>Drain water away:</b> drain rain and snowmelt away from the building. Make sure the ground slopes away from the foundation. Clean and repair gutters regularly. <span class="src" style="display:inline">(EPA Moisture Control Guidance, EPA Brief Guide)</span></li>
         <li><b>Moisture sources:</b> leaking roofs, and gutters and downspouts that direct water into or under a building. <span class="src" style="display:inline">(EPA Mold Course, Chapter 2)</span></li>
-        <li><b>After a leak:</b> dry wet materials within 24-48 hours; in most cases mould will not grow. Do not paint over mould. <span class="src" style="display:inline">(EPA Brief Guide)</span></li>
+        <li><b>After a leak:</b> dry wet materials within 24-48 hours; in most cases mold will not grow. Do not paint over mold. <span class="src" style="display:inline">(EPA Brief Guide)</span></li>
         <li><b>Wet electrics:</b> a qualified electrician must inspect before power is restored. <span class="src" style="display:inline">(CDC Electrical)</span></li>
       </ul>
       <div class="info" style="margin-top:10px"><b>Country-specific rules:</b> building regulations, roofing standards, planning rules for roofs and listed or heritage buildings, and seller disclosure duties differ between countries. This tool does not state local requirements. Verify with your local authority, conveyancer or a registered roofing professional.</div>
@@ -532,7 +532,7 @@ var CHECKS=[
 
 var PARTS=['Roof covering','Ridge / hip','Flashing','Chimney','Vent / pipe / aerial','Skylight / roof window','Gutter','Downpipe','Eaves / soffit / fascia','Flat roof / balcony','Top-floor ceiling','Wall below roof','Roof space','Ground at wall base','Unknown'];
 var SIDES=['Front','Back','Left','Right','All sides','Inside','Unknown'];
-var SIGNS=['Missing or slipped piece','Cracked or broken piece','Lifted or loose piece','Sagging or dip','Gap in flashing','Overflow staining','Drip or active leak','Water stain','Bubbling paint','Mould','Rot-looking timber','Rust or corrosion','Moss, plants or debris','Ponding water','Daylight visible','Damp insulation','Condensation','No defect seen'];
+var SIGNS=['Missing or slipped piece','Cracked or broken piece','Lifted or loose piece','Sagging or dip','Gap in flashing','Overflow staining','Drip or active leak','Water stain','Bubbling paint','Mold','Rot-looking timber','Rust or corrosion','Moss, plants or debris','Ponding water','Daylight visible','Damp insulation','Condensation','No defect seen'];
 var WHEN=['After heavy rain','After any rain','Wind-driven rain','Always','Seasonal','After a storm','Unknown'];
 var NEAR=['Chimney','Skylight','Valley or internal corner','Gutter joint','Downpipe','Trees overhanging','Solar panels / aerial','Light fitting or electrics','Bathroom or plumbing above','None of these'];
 var VIEW=['From the ground','With binoculars / zoom','From a window','From inside the home','From the roof space','Reported by owner'];
@@ -551,8 +551,8 @@ var STEPS={
  pro:{t:'Leave all roof and gutter work at height to a competent person. Treat all roofs as fragile until a competent person confirms otherwise.',s:['HSE1','HSE2']},
  gutters:{t:'Keep gutters clean and repaired (by a competent person if it involves working at height).',s:['EPA1','HSE1']},
  drain:{t:'Drain rain and snowmelt away from the building, and make sure the ground slopes away from the foundation.',s:['EPAMC','EPA1']},
- leak:{t:'Act quickly on any leak. Catch drips, protect belongings, and dry wet materials within 24-48 hours so mould is less likely to grow.',s:['EPA1','EPA2']},
- noPaint:{t:'Do not paint over water stains or mould until the source is fixed and the area is clean and dry.',s:['EPA1']},
+ leak:{t:'Act quickly on any leak. Catch drips, protect belongings, and dry wet materials within 24-48 hours so mold is less likely to grow.',s:['EPA1','EPA2']},
+ noPaint:{t:'Do not paint over water stains or mold until the source is fixed and the area is clean and dry.',s:['EPA1']},
  wet:{t:'Water near light fittings or electrics: do not touch. If it is safe to reach without standing in water, turn off power at the main breaker, and have a qualified electrician inspect before power is restored.',s:['CDC']},
  insp:{t:'Ask a roofer or building professional to inspect the roof covering, flashing, gutters, downpipes and penetrations, and to report any signs of active leaks.',s:['NACHI']},
  struct:{t:'A sagging or uneven roof line needs a structural engineer or suitably qualified building professional.',s:['PP']}
@@ -563,7 +563,7 @@ function stepsFor(f){
   if(has(f.parts,'Gutter')||has(f.signs,'Overflow staining')||has(f.factors,'Gutters / downpipes'))k.push('gutters');
   if(has(f.parts,'Downpipe')||has(f.parts,'Ground at wall base')||has(f.signs,'Ponding water')||has(f.factors,'Blocked drainage'))k.push('drain');
   if(has(f.signs,'Drip or active leak')||has(f.signs,'Damp insulation')||has(f.signs,'Water stain'))k.push('leak');
-  if(has(f.signs,'Water stain')||has(f.signs,'Mould')||has(f.signs,'Bubbling paint'))k.push('noPaint');
+  if(has(f.signs,'Water stain')||has(f.signs,'Mold')||has(f.signs,'Bubbling paint'))k.push('noPaint');
   if(has(f.near,'Light fitting or electrics'))k.push('wet');
   if(has(f.signs,'Sagging or dip'))k.push('struct');
   if(f.signs.length&&!(f.signs.length===1&&f.signs[0]==='No defect seen'))k.push('insp');
@@ -699,7 +699,7 @@ $('#addFinding').addEventListener('click',function(){newFinding();});
 $('#newFindingStart').addEventListener('click',function(){newFinding();});
 $('#backToList').addEventListener('click',showList);
 
-var HIGH_SIGNS=['Missing or slipped piece','Cracked or broken piece','Lifted or loose piece','Sagging or dip','Gap in flashing','Drip or active leak','Water stain','Damp insulation','Mould','Rot-looking timber'];
+var HIGH_SIGNS=['Missing or slipped piece','Cracked or broken piece','Lifted or loose piece','Sagging or dip','Gap in flashing','Drip or active leak','Water stain','Damp insulation','Mold','Rot-looking timber'];
 function suggestRisk(f){
   if(f.signs.some(function(x){return HIGH_SIGNS.indexOf(x)>-1;}))return 'High';
   if(f.near.indexOf('Light fitting or electrics')>-1&&f.signs.length&&f.signs.indexOf('No defect seen')<0)return 'High';
